@@ -1,0 +1,819 @@
+{
+ "3k-4": [],
+ "Bajnok": [
+  [
+   "2611.00842v1",
+   "The Harborth constant of Cp ⊕ Cp for every prime p ≥ 11"
+  ]
+ ],
+ "Cilleruelo": [
+  [
+   "2612.04302v2",
+   "Proof of the Cilleruelo conjecture on the LCM of polynomial values for cubics and quartics"
+  ],
+  [
+   "2612.00884v1",
+   "Alpöge's Erdős–Szemerédi theorem gives, for large finite sets AAA in number fields of bounded degree, ∣A+AA∣,∣A(A+A)∣≥∣A∣2−ε|A+AA|,|A(A+A)|\\ge|A|^{2-\\varepsilon}∣A+AA∣,∣A(A+A)∣≥∣A∣2−ε, and his curve count proves the Alon–Angel–Benjamini–Lubetzky square-sum conjecture"
+  ]
+ ],
+ "Freiman": [
+  [
+   "2612.10804v1",
+   "The gap above the first-moment bound for binary DP-colouring"
+  ],
+  [
+   "2612.10516v1",
+   "Small doubling and the rank of a covering progression"
+  ],
+  [
+   "2612.10513v1",
+   "Sums of dilates and the cost of convex covers"
+  ],
+  [
+   "2612.10489v1",
+   "Freiman Maps on Convex Lattice Sections"
+  ],
+  [
+   "2612.10444v1",
+   "Gaussian Norms, Entropy and the Polynomial Freiman–Ruzsa Conjecture"
+  ],
+  [
+   "2612.10438v1",
+   "Small Induced Sets Preserving the Integral Freiman Group"
+  ],
+  [
+   "2612.10364v1",
+   "Polynomial Freiman-Ruzsa Bounds for Sums of Independent Small-Doubling Sets"
+  ],
+  [
+   "2612.07258v1",
+   "Discretized Sum-Product Beyond the Parseval Threshold, Positive-Characteristic L2L^2L2-Flattening, and Nonlinear Fourier Decay over Fq((t))\\mathbb{F}_q((t))Fq​((t))"
+  ],
+  [
+   "2612.07036v1",
+   "Few Translates via Period Lattices"
+  ],
+  [
+   "2612.05678v1",
+   "Polynomial correlation and sharp dimension bounds for cyclic Gowers norms"
+  ]
+ ],
+ "Hegyvári": [
+  [
+   "2612.09132v1",
+   "Erdős Problem 880: A Short, Lean-Verified Proof by Adding One Point to Each Interval"
+  ],
+  [
+   "2612.08634v1",
+   "Erdős Problem 339: A Short, Lean-Verified Proof by Averaging and the Optimal Exponential Rate"
+  ]
+ ],
+ "Property D": [
+  [
+   "2612.08566v1",
+   "The Liouville property of Cayley graphs is not stable under a change of generators"
+  ],
+  [
+   "2612.04544v1",
+   "Extending Gâteaux smooth norms from ℓ1\\ell_1ℓ1​"
+  ]
+ ],
+ "Sidon sets": [
+  [
+   "2612.09091v2",
+   "The Sidon–Ramsey numbers SR(9), SR(10) and SR(11)"
+  ],
+  [
+   "2612.07030v2",
+   "Exact certificates for modular Sidon-Ramsey numbers, cyclic lifts and anti-Ramsey partitions"
+  ],
+  [
+   "2612.06394v1",
+   "A 6-colouring of K36K_{36}K36​ with no monochromatic 4-cycle: R6(C4)≥37R_6(C_4) \\ge 37R6​(C4​)≥37"
+  ],
+  [
+   "2612.05269v2",
+   "The eight- and nine-colour Sidon-Ramsey numbers"
+  ],
+  [
+   "2612.02515v1",
+   "Linear equations in Sidon sets, code redundancy and chromatic thresholds"
+  ],
+  [
+   "2612.01079v1",
+   "Difference constraints, rigidity, and windows for finite Sidon sets"
+  ],
+  [
+   "2611.00767v1",
+   "Small maximal integer Sidon sets by finite phase colorings"
+  ],
+  [
+   "2610.00562v1",
+   "Edge multiset dimension of subdivided complete graphs"
+  ]
+ ],
+ "Sidon subsets": [],
+ "additive bases": [
+  [
+   "2612.10606v2",
+   "Additive bases, prescribed deletions and subset sums in finite abelian ppp-groups"
+  ],
+  [
+   "2612.07915v1",
+   "Small Additive Bases with Bounded Higher Energy and Applications to Binary Storage"
+  ],
+  [
+   "2612.07887v1",
+   "Signed Sums and the Square Mean of Additive Bases"
+  ],
+  [
+   "2612.07888v1",
+   "Growing memory in digit constructions and structured repair of additive bases"
+  ],
+  [
+   "2612.07038v1",
+   "Additive Bases of Order Two with Prescribed Local Occupancies"
+  ],
+  [
+   "2612.06338v1",
+   "Disjoint representations in additive bases without minimal subbases"
+  ],
+  [
+   "2612.05078v1",
+   "On the support of a product of linear forms, weighted permanents and additive bases"
+  ],
+  [
+   "2612.03157v2",
+   "Additive bases in finite abelian ppp-groups via weighted Koszul complexes"
+  ]
+ ],
+ "additive structure": [
+  [
+   "2612.10072v1",
+   "The sharp logarithmic exponent for metric Poissonian pair correlation"
+  ],
+  [
+   "2612.07156v1",
+   "Four Results on Proof Degree and Additive Structure in Subset Sum"
+  ],
+  [
+   "2612.03581v1",
+   "A proof of the planar Erdős distinct distances conjecture"
+  ]
+ ],
+ "additive volume": [],
+ "binary B2": [],
+ "convex sequences": [],
+ "convex sets": [
+  [
+   "2612.10165v1",
+   "The Gaussian S-inequality for all right-invariant matrix norms"
+  ],
+  [
+   "2612.09750v2",
+   "The Weyl problem for unbounded convex sets in hyperbolic space"
+  ],
+  [
+   "2612.09652v1",
+   "Normal structure, the Radon–Nikodým property and common fixed points for nonexpansive semigroups"
+  ],
+  [
+   "2612.09527v1",
+   "Convex neural codes are undecidable in dimensions three and higher"
+  ],
+  [
+   "2612.09321v1",
+   "Linear-size weak epsilon-nets for planar point sets in convex position"
+  ],
+  [
+   "2612.09154v1",
+   "Joint spectra of multiple averages at rounded affine times"
+  ],
+  [
+   "2612.08899v2",
+   "The Weyl problem for convex domains in quasi-Fuchsian manifolds with particles"
+  ],
+  [
+   "2612.08631v1",
+   "An Elementary Proof of Cattani's Mixed Hodge-Riemann Theorem on Arbitrary Convex Sets"
+  ],
+  [
+   "2612.08570v1",
+   "Block Inequalities for Mixed Intrinsic Volumes and Sharp-Order Stability"
+  ],
+  [
+   "2612.08345v1",
+   "Beyond the Halo Conjecture: Convex Bases and Solyanik Estimates"
+  ],
+  [
+   "2612.08079v2",
+   "Pólya's (1954) Conjecture Holds for Sums of Dirichlet Eigenvalues on Every Finite-Volume Open Set"
+  ],
+  [
+   "2612.07153v1",
+   "Fixed-Volume Shapes Minimizing the Sum of the First N Dirichlet Eigenvalues Converge to a Ball as N Grows"
+  ],
+  [
+   "2612.06126v2",
+   "A convex nonagon of area less than 0.243698 that covers every arc of unit length"
+  ],
+  [
+   "2612.05265v1",
+   "A convex neural code with no open polyhedral realization in any dimension"
+  ],
+  [
+   "2612.03972v1",
+   "Quantitative stability of the cube Wulff inequality with optimal dimensional dependence"
+  ],
+  [
+   "2612.03811v1",
+   "The complex Gaussian SSS-inequality and multiaffine Laplace transforms"
+  ],
+  [
+   "2612.02422v1",
+   "Relative inradii in Banach spaces"
+  ],
+  [
+   "2612.01977v1",
+   "Relative inradii of convex covers"
+  ],
+  [
+   "2612.01687v2",
+   "Convex surfaces in de Sitter space with prescribed metric"
+  ],
+  [
+   "2612.00253v2",
+   "Piercing convex sets with hyperplanes"
+  ],
+  [
+   "2612.00229v1",
+   "Exact Additive VC_2-Dimension in R^3 and a Single-Exponential VC_n Bound for Convex Sets in R^{n+1}"
+  ],
+  [
+   "2612.00099v3",
+   "Unbounded Integers Preserve Conic Hierarchies and Direct Polyhedral Bounds"
+  ],
+  [
+   "2610.00570v1",
+   "A continuum whose hyperspace of regular subcontinua is homeomorphic to the irrationals"
+  ],
+  [
+   "2610.00269v1",
+   "Sharp fractional Helly bounds for common affine flats"
+  ]
+ ],
+ "convex sumsets": [],
+ "cyclic groups": [
+  [
+   "2612.10923v1",
+   "Rank and Logarithmic Image Bounds for Near-Additive Maps on Finite Groups"
+  ],
+  [
+   "2612.10926v1",
+   "Roots of p-Torsion Polynomials and the Structure of Truncated Augmentation Ideals of Finite Abelian p-Groups"
+  ],
+  [
+   "2612.11137v1",
+   "Recovering Addition and Ring Actions from Coset Partitions"
+  ],
+  [
+   "2612.10880v1",
+   "Directed diameter and subquadratic synchronization on cyclic groups"
+  ],
+  [
+   "2612.10771v1",
+   "Sharp deletion thresholds for group multiplication tables"
+  ],
+  [
+   "2612.10521v1",
+   "Exact Catalyst Widths for Galois Groups Cp×CpaC_p\\times C_{p^a}Cp​×Cpa​"
+  ],
+  [
+   "2612.10145v1",
+   "The Fundamental Theorem of Finite Abelian Groups in Lean 4: Elementary Divisors, Invariant Factors, and Partition Classification"
+  ],
+  [
+   "2612.10097v1",
+   "The catenary degree of homocyclic groups of rank two"
+  ],
+  [
+   "2612.09910v1",
+   "Polya Enumeration Theorem and Cycle Index Polynomials in Lean 4: Formalized Orbit Counting, Cyclic Necklaces, and Dihedral Bracelets"
+  ],
+  [
+   "2612.09341v1",
+   "Fuglede's conjecture in three-prime cyclic groups with one odd prime of exponent one"
+  ],
+  [
+   "2612.09051v3",
+   "One homology deck for any finite list of finite abelian groups"
+  ],
+  [
+   "2612.08574v1",
+   "Fuglede's conjecture in cyclic groups of order p2q2r2p^2q^2r^2p2q2r2"
+  ],
+  [
+   "2612.08474v1",
+   "Subnormal Series, Zassenhaus's Butterfly Lemma, Schreier Refinement, and the Jordan-Holder Theorem for Finite Groups in Lean 4"
+  ],
+  [
+   "2612.07906v1",
+   "Odd-distance graphs in the Manhattan metric"
+  ],
+  [
+   "2612.07899v3",
+   "Every bilateral weighted shift has a nontrivial hyperinvariant subspace"
+  ],
+  [
+   "2612.07801v1",
+   "Short product-one subsequences over split metacyclic groups"
+  ],
+  [
+   "2612.07250v1",
+   "Newton polygons of Fourier matrices of finite abelian groups"
+  ],
+  [
+   "2612.07165v1",
+   "Problems of Caro on degree congruences and zero-sum Ramsey numbers"
+  ],
+  [
+   "2612.06394v1",
+   "A 6-colouring of K36K_{36}K36​ with no monochromatic 4-cycle: R6(C4)≥37R_6(C_4) \\ge 37R6​(C4​)≥37"
+  ],
+  [
+   "2612.06090v2",
+   "Constant-Query Extraction for Elliptic Curve Discrete Logarithms: 1 + o(1) Expected or Two Deterministic Dual-Number Sums"
+  ],
+  [
+   "2612.05678v1",
+   "Polynomial correlation and sharp dimension bounds for cyclic Gowers norms"
+  ],
+  [
+   "2612.04946v2",
+   "PRODUCT-PRESERVING LIFTS AND SYMMETRIC ACTIONS ON FINITE SIMPLE QUOTIENTS"
+  ],
+  [
+   "2612.04583v1",
+   "Four-Point Reflection Expansion and Critical Restricted Sumsets in Prime Cyclic Groups"
+  ],
+  [
+   "2612.03217v1",
+   "Uniform Gaussian approximation for weighted sums of random Hadamard rows"
+  ],
+  [
+   "2612.03289v1",
+   "The refined local lifting conjecture for metacyclic groups"
+  ],
+  [
+   "2612.02551v1",
+   "Lattice width and the length of Cayley decompositions in terms of Ehrhart degree"
+  ],
+  [
+   "2612.02132v1",
+   "Classification of uniform easy quantum groups"
+  ],
+  [
+   "2612.02015v2",
+   "Hyperbolic Groups Break Abert-Nikolov's (2012) Cost Multiplicativity at Every Index"
+  ],
+  [
+   "2612.01923v2",
+   "Subindices and Subfactor Spectra in Finite Cyclic Groups"
+  ],
+  [
+   "2612.01847v1",
+   "Littlewood's Problem Modulo a Prime: Rank Rigidity, Inverse Theory, and Sharp Bounds"
+  ],
+  [
+   "2612.01885v2",
+   "A Bohr recurrent set of integers with a finitely colorable distance graph"
+  ],
+  [
+   "2612.00957v1",
+   "Positive-Definite Weak Tilings and Coven–Meyerowitz (T2): All Eight Cardinality-pqrpqrpqr Layers in Zp2q2r2\\mathbb{Z}_{p^2q^2r^2}Zp2q2r2​, Multi-Prime Cyclic Groups, and Frequency Smuggling"
+  ],
+  [
+   "2612.00436v1",
+   "No polynomial bound for the phylogenetic complexity of cyclic groups"
+  ],
+  [
+   "2612.00336v1",
+   "Latin squares without proper subsquares from blocks of cyclic groups"
+  ],
+  [
+   "2612.00200v1",
+   "The modeling conjecture for quantum permutation groups"
+  ],
+  [
+   "2612.00088v1",
+   "The solution of Douglas' factorization problem"
+  ],
+  [
+   "2611.01413v1",
+   "Five-column cyclic difference matrices at twelve orders of the form 9p9p9p"
+  ],
+  [
+   "2611.00818v1",
+   "Noncommutative curves and surfaces in small degree"
+  ],
+  [
+   "2611.00522v1",
+   "Nowhere-zero flow reconfiguration in every finite abelian group of order at least 3024"
+  ],
+  [
+   "2611.00241v1",
+   "Autocorrelation Phase Lattices on Cyclic Groups: Unit Supports, 2pq Orbit Profiles, and Binary Reconstruction"
+  ],
+  [
+   "2610.00678v7",
+   "Geometric Computation: Twin Helices and the Algebra of Flow"
+  ],
+  [
+   "2610.00673v1",
+   "Small-index subsequences in finite cyclic groups"
+  ]
+ ],
+ "few arithmetic progressions": [],
+ "segments": [
+  [
+   "2612.11520v1",
+   "The top of quadratic Lagrange spectra for periods (1,v)(1,v)(1,v)"
+  ],
+  [
+   "2612.11451v1",
+   "Independent Set versus Clique in Segment Graphs"
+  ],
+  [
+   "2612.10962v1",
+   "Stein's (1979) Weighted Bochner–Riesz Conjecture Is False for Small Orders in Every Dimension Above One"
+  ],
+  [
+   "2612.10792v1",
+   "Geodesic segments and the Weil–Petersson curvature spectrum in large genus"
+  ],
+  [
+   "2612.10554v1",
+   "Frobenius Classes and the Generalized Sato–Tate Conjecture"
+  ],
+  [
+   "2612.10538v1",
+   "Orbit records and transport under a lower bound on arc mass"
+  ],
+  [
+   "2612.10436v1",
+   "Two-dimensional lifts of Hanner polytopes with segments over the vertices"
+  ],
+  [
+   "2612.10204v1",
+   "Folded ribbonlength of the figure-eight knot"
+  ],
+  [
+   "2612.10002v1",
+   "Prescribing subrank growth under direct sums"
+  ],
+  [
+   "2612.09823v1",
+   "Compression of binary determinant sums and a stronger variation bound for spatial paths"
+  ],
+  [
+   "2612.09758v1",
+   "The Kleitman–West edge count at all ranks"
+  ],
+  [
+   "2612.09632v1",
+   "How Many Menus Determine a Ranking Distribution?"
+  ],
+  [
+   "2612.09608v1",
+   "Thermal Collapse of Continuous Zero-Temperature Optical Conductivity in Two Dimensions"
+  ],
+  [
+   "2612.09600v1",
+   "Poisson–Dirichlet Exchange Cycles in the Dilute Three-Dimensional Bose–Hubbard Gas"
+  ],
+  [
+   "2612.09599v1",
+   "Normal Fourier Conduction in One- and Two-Dimensional Autonomous Canonical Lattices"
+  ],
+  [
+   "2612.09363v1",
+   "Bounds and support structure for Moser's worm problem"
+  ],
+  [
+   "2612.09278v1",
+   "An obstruction to splitting-cost bounds in Collatz trees at all inverse depths"
+  ],
+  [
+   "2612.08640v4",
+   "Weighted Connectivity Augmentation is FPT"
+  ],
+  [
+   "2612.09055v1",
+   "Induced paths and stable substitutions in independence polynomials"
+  ],
+  [
+   "2612.09032v1",
+   "Tight paths, three-edge obstructions and a fifteen-sided cover for Moser's worm problem"
+  ],
+  [
+   "2612.08966v1",
+   "Insertion slots and couplings for linear extensions"
+  ],
+  [
+   "2612.08923v1",
+   "Rational Optima and Second-Order Arithmetic in Three-Graph Profiles"
+  ],
+  [
+   "2612.08871v1",
+   "Drapeability, contact identities and convex covers of unit arcs"
+  ],
+  [
+   "2612.08819v1",
+   "Seven spatial segments of prescribed lengths and the last exceptional three-form"
+  ],
+  [
+   "2612.08319v1",
+   "Brownian Bridges for Random de Bruijn Cycles and Sharp Discrepancy for the Thorp Shuffle"
+  ],
+  [
+   "2612.08281v1",
+   "An Improved PTAS for Maximum-Weight Independent Set of Rectangles"
+  ],
+  [
+   "2612.08269v1",
+   "A formula for root heights in the affine Weyl groups of types B, C, and D"
+  ],
+  [
+   "2612.07802v1",
+   "Directional disorder correlations and winding coefficients of the Ising model on a finite cylinder"
+  ],
+  [
+   "2612.06486v1",
+   "Uncountable chains of pointed connected spaces need not have weak colimits that preserve homotopy groups, as conjectured by Arlin and Christensen"
+  ],
+  [
+   "2612.07260v1",
+   "A PTAS for Maximum-Weight Independent Set of Rectangles"
+  ],
+  [
+   "2612.07147v1",
+   "Joint Residue Laws for Collatz Words and Two Conjectures of Rees"
+  ],
+  [
+   "2612.07128v2",
+   "Korevaar's conjecture on the two-dimensional Müntz–Szász problem for lattice points"
+  ],
+  [
+   "2612.06650v1",
+   "Probabilistic Degree s14/15s^{14/15}s14/15 and Super-Quadratic Depth-3 Reductions for Full-Binary-Basis Boolean Formulas"
+  ],
+  [
+   "2612.06391v1",
+   "Sharp local recovery of a tail coefficient from finitely many critical-value gaps"
+  ],
+  [
+   "2612.06334v2",
+   "The small squares cannot stay together"
+  ],
+  [
+   "2612.06303v1",
+   "The dependence on the number of paths in even theta graphs"
+  ],
+  [
+   "2612.06100v1",
+   "Squarefree Level of Distribution 3/20 for Fouvry–Iwaniec Primes and Squarefree P5 Representations of Large Even Integers"
+  ],
+  [
+   "2612.06009v1",
+   "Timelike convergence excludes degenerate compact Cauchy horizons"
+  ],
+  [
+   "2612.05903v1",
+   "Detecting a Cycle of Prescribed Length Requires Every Adjacency Query"
+  ],
+  [
+   "2612.05469v1",
+   "The loop density of biased random hitomezashi patterns"
+  ],
+  [
+   "2612.05241v2",
+   "Weak Mixing of Polygonal Billiards and Spectral Rigidity of Euclidean Cone Surfaces"
+  ],
+  [
+   "2612.05219v1",
+   "The largest convex hull of a connected system of d+2d+2d+2 segments"
+  ],
+  [
+   "2612.04606v1",
+   "Always-Correct Succinct Dynamic Fusion Nodes Are Impossible: A Cell-Probe Lower Bound in the Small-Set, Large-Universe Regime"
+  ],
+  [
+   "2612.04588v2",
+   "The Legendre-Assouad Conjecture for Spherical and Curved Hypersurface Maximal Functions"
+  ],
+  [
+   "2612.03469v1",
+   "Negative Experimental Evaluation of Dense, Twinned, and Aperiodic Single-Qubit Dynamical-Decoupling \"Lullaby\" Sequences on QuTech Tuna-9, Nonnegative Supermartingale Drift Monitoring (SEED-11), and Lean 4 Autonomous Amplitude-Damping Bounds"
+  ],
+  [
+   "2612.03959v1",
+   "An O(log log n) Price of Stability for General Undirected Shapley Network Design Games"
+  ],
+  [
+   "2612.03844v1",
+   "The approximation complexity of the Tutte polynomial"
+  ],
+  [
+   "2612.03825v1",
+   "A linear lower bound for dissections of regular polygons into rectangles with curved cuts"
+  ],
+  [
+   "2612.03560v1",
+   "A counterexample to Gori's conjecture on the convex hull of connected segments"
+  ],
+  [
+   "2612.03409v1",
+   "The Izeki–Nayatani invariant of buildings of type A~2\\widetilde{A}_2A2​ with finite links"
+  ],
+  [
+   "2612.03346v1",
+   "Unequal left and right Krull dimensions of Noetherian domains"
+  ],
+  [
+   "2612.03475v1",
+   "A Subexponential-Time Approximation Scheme for Weighted Completion Time on Identical Machines"
+  ],
+  [
+   "2612.03445v1",
+   "An Eisenstein congruence and its 5-adic lifts on compact U(3) at level 887"
+  ],
+  [
+   "2612.03491v2",
+   "A subquadratic approximation scheme for planar two-terminal unreliability"
+  ],
+  [
+   "2612.03598v1",
+   "A tree of given segment sequence whose remoteness minimisers all have three branch vertices"
+  ],
+  [
+   "2612.02992v1",
+   "Grain-size crossover, triple-junction closure, and three-dimensional mechanics in martensitic polycrystals"
+  ],
+  [
+   "2612.02902v1",
+   "A sharp vertex-index bound between a diamond and an affine-regular hexagon"
+  ],
+  [
+   "2612.02890v1",
+   "Power-of-two counting captures uniform TC⁰: Three layers are necessary and sufficient for multiplication"
+  ],
+  [
+   "2612.02496v1",
+   "The unique capacity-achieving stationary input of the binary deletion channel"
+  ],
+  [
+   "2612.02424v1",
+   "Spines in countable posets of finite width"
+  ],
+  [
+   "2612.02368v1",
+   "Average shadowing without asymptotic average shadowing"
+  ],
+  [
+   "2612.02274v1",
+   "Positive metric entropy near analytic surface maps with an elliptic periodic point"
+  ],
+  [
+   "2612.02170v1",
+   "The sharp Llog⁡2LL\\log^2 LLlog2L threshold for kkk-Hessian equations"
+  ],
+  [
+   "2612.02169v2",
+   "Holonomy and invariant functions on Euclidean cone surfaces with an application to polygonal billiards"
+  ],
+  [
+   "2612.02017v1",
+   "Deciding the order of an endpoint variation for polynomial integrators"
+  ],
+  [
+   "2612.01579v1",
+   "How many initial primes generate the multiplicative group modulo a prime?"
+  ],
+  [
+   "2612.01539v1",
+   "A quarter-power bound for finite Pierce expansions"
+  ],
+  [
+   "2612.00803v1",
+   "Thurston's earthquake metric has unbounded asymmetry, and short earthquakes are geodesics"
+  ],
+  [
+   "2612.00770v4",
+   "The Miranda–Paolini–Stepanov (2006) Horseshoe Conjecture Is True"
+  ],
+  [
+   "2612.00702v2",
+   "Computing the treewidth of planar graphs in time 2O(n)2^{O(\\sqrt n)}2O(n​)"
+  ],
+  [
+   "2612.00567v1",
+   "Strict convexity of planar first-passage shapes for absolutely continuous laws"
+  ],
+  [
+   "2612.00303v1",
+   "A Jordan Curve Theoretic Reduction of Planar Maps to Concentric Annuli"
+  ],
+  [
+   "2612.00207v1",
+   "No three-piece dissection of a regular hexagon into a square with simple polygonal pieces and at most eight reflex corners"
+  ],
+  [
+   "2611.01212v4",
+   "Two-sided bounds for site percolation on the square lattice"
+  ],
+  [
+   "2611.00541v3",
+   "Wills' (1981) conjecture holds if and only if the dimension is at most 4, and other miscellanea"
+  ],
+  [
+   "2611.00540v2",
+   "Wills' (1981) conjecture holds if and only if the dimension is at most 4"
+  ],
+  [
+   "2611.00068v2",
+   "Arcs of Π(1+z^p): prime races, the Gaussian core, Dirichlet L-functions and a certified solver for Subset Sum"
+  ],
+  [
+   "2610.00442v1",
+   "Inscribed Square Problem and an Embedding of M¨obius Band in a Family of Solid Toruses"
+  ]
+ ],
+ "small doubling": [
+  [
+   "2612.10516v1",
+   "Small doubling and the rank of a covering progression"
+  ],
+  [
+   "2612.00884v1",
+   "Alpöge's Erdős–Szemerédi theorem gives, for large finite sets AAA in number fields of bounded degree, ∣A+AA∣,∣A(A+A)∣≥∣A∣2−ε|A+AA|,|A(A+A)|\\ge|A|^{2-\\varepsilon}∣A+AA∣,∣A(A+A)∣≥∣A∣2−ε, and his curve count proves the Alon–Angel–Benjamini–Lubetzky square-sum conjecture"
+  ]
+ ],
+ "sum-free sets": [
+  [
+   "2611.00752v1",
+   "An Explicit Removal Estimate for Reciprocal-Sum-Free Sets"
+  ],
+  [
+   "2610.00599v1",
+   "A logarithmic error term for subset sums of zero-sum-free sets"
+  ]
+ ],
+ "sums of dilates": [
+  [
+   "2612.11462v1",
+   "From many coefficient lists to all sums of dilates"
+  ],
+  [
+   "2612.11252v1",
+   "Optimal residue sampling and linear differential identities for periodic divisor sums"
+  ],
+  [
+   "2612.10513v1",
+   "Sums of dilates and the cost of convex covers"
+  ],
+  [
+   "2612.10376v1",
+   "Sharp leading exponents for sums of dilates"
+  ]
+ ],
+ "zero-sum sequences": [
+  [
+   "2612.10097v1",
+   "The catenary degree of homocyclic groups of rank two"
+  ],
+  [
+   "2612.09429v1",
+   "Counting minimal zero-sum sequences over finite abelian groups"
+  ],
+  [
+   "2612.09395v1",
+   "A note on the number of minimal zero-sum sequences over finite abelian groups"
+  ],
+  [
+   "2612.07243v2",
+   "On the cross number conjecture of Gao and Wang for finite abelian ppp-groups"
+  ],
+  [
+   "2612.06527v1",
+   "The catenary degree of elementary 333-groups"
+  ],
+  [
+   "2612.06048v1",
+   "The catenary degree of finite abelian groups of rank two with distinct invariant factors"
+  ],
+  [
+   "2612.05522v1",
+   "Long minimal zero-sum sequences in discrete Euclidean balls"
+  ]
+ ]
+}
