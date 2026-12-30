@@ -41,3 +41,7 @@
 - Sider Scholar 的 [初次复核](logs/recheck-scholar.jsonl) 和 [扩展复核](logs/extension-scholar.jsonl) 含查询、过滤条件、当次返回数与前至多 12 条题名、标识和链接。引用过滤用 W2888475733、W7207531302、W7211868388，分别为 FSS、Shin、Zhang 的对应记录。不是完整引文索引。另用其 arXiv 接口查题名片段 Rainbow and monochromatic circuits，定位 2012.05037v3。[Google Scholar 接口补查](logs/extension-gs.jsonl) 在 2018 年起始过滤下多数返回空，原题精确题名也未命中，故不具备排除力。
 - [DataCite 记录](logs/recheck-datacite.jsonl) 来自 /dois 的 query 参数与 page[size]=25，保留接口报告的总数及实际收到的题名、DOI，二者可能不一致。[其他索引片段](logs/recheck-indexes.txt) 含 Hexagon 的搜索计数及筛选题名、部分 Crossref 返回和 DataCite 超时后读不到结果文件的记录。检索仅保存与核查相关的部分。缺失文件不能解释为零项。查到的主要全文有[版本校验表](logs/recheck-pdfs.tsv)，链接按论文标识给出。
 - 直连 OpenAlex 对部分标识返回 429，Elsevier 图论论文 PDF 和三篇 Zenodo 原记录 PDF 返回 403，DataCite 对单个 DOI 的请求遇到 503，若干组合查询超时。改查 Sider Scholar、arXiv 作者稿、Crossref 和 DataCite 题名检索。没有穷尽 MathSciNet、zbMATH、未索引材料、作者通信或尚未公开的解答。本文仅核对相关命题和证明步骤，未验证上述论文的其他声明。
+
+## 五　单圈估计的复核
+
+补充第二条推导后，用 [检索记录](logs/cycle-scholar.jsonl) 中的 unicyclic、incidence matrix、lift matroid、Freiman、spanning tree 等词交叉检索。[Funk–Pivotto–Slilaty](https://arxiv.org/pdf/1609.05574v5) §2.6 已有删顶点关联矩阵增加一行边权的表示。本文行展开中每一项在连通时正是这种矩阵的转置，边权为原点的有向差。树消元和绕圈求和是基本图论操作，不主张首创。所查资料未定位到利用这个表示逐块求和证明 FSS (12) 的现成推论。这一交叉验证与首稿共用秩和直径行列式，只计为同一解答的补充。
