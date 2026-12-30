@@ -51,3 +51,7 @@
 ## 交付索引
 
 README 汇集各份材料、关键提交和研究局限。LEAN 记录两条估计共享的步骤、六条已检查引理、WidthBound 的待验证路径及等号分类的额外依赖。复查时应保留 c4bb4d0 的筛选和冻结文件，按已有结果处理 ad8b14c 的直接证明，避免将本轮复核或新写法重复计为一次解答。
+
+## 干净副本复现
+
+12 月 30 日 09:04 UTC。对 c6e06c7fc9d3ba08daa7bc22dfa97c22992f86b5 执行 git archive 并在一个新目录展开。只使用仓库跟踪的输入文件和本机工具链，两个 Python 脚本的完整输出分别与 logs/check.txt 和 logs/check_rigidity.txt 一致。Lean 版本和六个依赖查询与 logs/lean.txt 一致。由源码重建的七页 PDF 与已提交 PDF 逐字节一致，SHA-256 为 5b4a98b8fec4371143460ae1c762d3b4cdf2f66a10fdb6f89e1d886e7d51e9d3。检查了 Markdown 本地链接、JSON 解析、论文关键节、Git 对象和空白错误，未发现异常。c4bb4d0 中的候选表、原始来源、冻结目标、检索日志和校验表与复现时相同。没有向远端推送、外发或投稿。

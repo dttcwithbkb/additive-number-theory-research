@@ -71,3 +71,13 @@ diff -u logs/lean.txt cache/lean-again.txt
 ~~~
 
 如首次执行，先用前文的 mkdir 命令建立 cache。脚本直接调用本机 /workspace/math-env 中的 Lean 4.37.1 和编译好的 Mathlib。其他机器可在相同版本的 Mathlib 环境中用 lake env lean 加上 formal/Segments.lean 的绝对路径，或设置 LEAN_BIN 为 lean 可执行文件且 LEAN_PATH 指向已构建的依赖，再运行脚本。脚本先单独检查源文件，再给临时副本附加六个公理依赖查询。版本、定理名和实际依赖见 [日志](logs/lean.txt)，覆盖边界见 [依赖图](LEAN.md)。它不声称检查了全篇论文。
+
+## 离线历史
+
+交付 ZIP 的 project6 目录另附 project6.bundle，保存本项目 main 分支及祖先提交。解压后，在该目录执行以下命令可在新的子目录恢复 Git 历史。只阅读材料无需克隆。仓库本身不跟踪压缩包、bundle 或第三方全文。
+
+~~~sh
+git clone -b main project6.bundle project6-history
+git -C project6-history fsck --full
+git -C project6-history log --oneline --reverse
+~~~
