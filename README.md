@@ -1,2 +1,58 @@
-# additive-number-theory-research
-Autonomous Research Project 6: Long-standing Open Conjectures in Additive Number Theory
+# 项目 6　用连续整数段数控制加法体积
+
+[英文论文 PDF](paper/segments.pdf) · [LaTeX 源文件](paper/segments.tex) · [中文证明](RESULT.md) · [加强界与等号分类](EQUALITY.md) · [正确性自审](AUDIT.md)
+
+**自评 Grade 5，已有覆盖原题全部量词的证明稿。** 目标是 Freiman、Serra、Spiegel [2018 年预印本](https://arxiv.org/abs/1808.08455) 及 [2019 年期刊版](https://math.colgate.edu/~integers/t34/t34.pdf) 第 5 页的猜想 2，式 (12)。尚无独立同行评审或优先权确认。Lean 只核验了六条前置与归约引理。全部数字实验均独立于纸笔证明。
+
+## 主要结果
+
+若 $A\subset\mathbb Z$ 有 $k$ 个元素、加法维数为一，最少需 $s<k$ 个不交连续整数段表示，则
+$$\operatorname{vol}(A)\le 2^{s-1}(k-s)+1.$$
+
+关键在于把直径乘以一个非零整数后写成行列式。末列按段内的 $k-s$ 个单位切口分解。每次只切一个段，等和行仍可分成两条边，每个切口对直径的贡献至多 $2^{s-1}$。原界在论文第 2 节即证完，附录用单圈求和另证关键估计。
+
+对任意 $s<k$ 个非空块的划分，若 $w_j$ 是块的直径，$W=\sum_jw_j$，定理 7 给出
+$$\operatorname{diam}A\le(2^{s-1}-1)W+\max_j w_j.$$
+因此原界取等时至多一段有正宽度。定理 8 给出全部等号例的中点生成法，推论 9 说明每组可行的 $(k,s)$ 都能取等。第 6 页有长段位于内部的例子。原猜想的全段数证明、加强界与分类是本项目待外部复核的贡献。秩公式、边差子式估计、平行族事实及旧例均按已有成果处理。
+
+## 研究档案
+
+| 材料 | 位置 |
+|---|---|
+| 六个候选的数学表述、难度、已有进展和选择理由 | [CANDIDATES.md](CANDIDATES.md) |
+| 选题时的原始来源与开放状态 | [SOURCES.md](SOURCES.md) |
+| 冻结目标 | [TARGET.md](TARGET.md)，提交 c4bb4d0fd72e11aa52b2423648cdcadb00993b62 |
+| 恢复点、失败路线、边界修正与版本差异 | [PROCESS.md](PROCESS.md) |
+| 数学论证与逐条复核 | [RESULT.md](RESULT.md)、[EQUALITY.md](EQUALITY.md)、[AUDIT.md](AUDIT.md) |
+| 后续检索、已有引理、候选贡献与访问局限 | [ORIGINALITY.md](ORIGINALITY.md)、[检索原始记录及摘要](logs/) |
+| 复现说明、有限检验、英文稿构建 | [REPRODUCE.md](REPRODUCE.md)、[代码](code/)、[计算结果](logs/check.txt)、[矩阵检验](logs/check_rigidity.txt) |
+| 形式化定义、依赖、实际覆盖范围 | [LEAN.md](LEAN.md)、[Lean 代码](formal/Segments.lean)、[检查输出](logs/lean.txt) |
+
+## 关键提交
+
+从仓库根目录运行下列命令可复核研究顺序与冻结文件的完整性。第二条预期没有差异。
+
+~~~sh
+git log --reverse --format='%h %ai %s'
+git diff c4bb4d0 HEAD -- TARGET.md CANDIDATES.md SOURCES.md
+~~~
+
+| 提交 | 内容 |
+|---|---|
+| c4bb4d0 | 冻结六候选筛选、目标和来源 |
+| ad8b14c | 原猜想首次直接证明 |
+| d3cf913 | 期刊版本和已知子式界核对 |
+| 356c347 | 加强界、中点分类 |
+| 9d3552f | 独立秩消元和有限反例搜索 |
+| 1db672f | 英文论文初版和参数可行性 |
+| 811c3c0 | 原创性查重与引文归属 |
+| a3b4827 | 单圈论证和七页论文 |
+| 7126d91 | 数学自审和单独的矩阵枚举 |
+| df88f85 | Lean 前置引理与条件归约 |
+
+## 局限与后续研究
+
+1. 冻结公式在本稿中没有遗留的段数或段长情形。外部复核宜先检查第 2 节和原题定义，再检查定理 7 至 8 中从形式拆分回到实际端点的步骤。未能取得的若干满秩模型文献全文仍可能影响原创性判断。
+2. 本文未确定固定全部段长下的最优直径。加强界已给出一个稳定性结论。设段数界的直径亏损为 $\delta=2^{s-1}(k-s)-\operatorname{diam}A$，则最长段之外各段的宽度之和至多 $\delta$，由定理 7 移项即得。进一步的问题是小亏损能否迫使端点接近某个中点构造。这里不声称已证。
+3. 一般划分的加强界没有完整的取等分类。FSS 猜想 1 给定的是倍增数和维数，不能把它的全部条件换成段数条件。该问题没有在此解决，未将它替换成项目目标。
+4. 供独立形式化者续接的首个数学任务是把整数块标号的常值性提升到有理核并提取非零子式，随后按 [依赖图](LEAN.md) 证明 WidthBound。无需将有限枚举当成公理。
