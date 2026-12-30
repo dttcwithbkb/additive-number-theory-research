@@ -1,0 +1,5 @@
+n 1 row types 6 matrices 6 saturated 1
+n 2 row types 21 matrices 210 saturated 5
+n 3 row types 55 matrices 26235 saturated 64
+n 4 row types 120 matrices 8214570 saturated 1587
+All finite rigidity checks passed.
