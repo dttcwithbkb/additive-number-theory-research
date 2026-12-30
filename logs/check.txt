@@ -1,0 +1,11 @@
+box 16 {'sets': 65535, 'dimension_one': 48446, 'eligible': 48255} equality 64
+all partitions in box 8 {'dimension_one': 121, 'partitions': 89055, 'tight': 180}
+boundary 2 4 diameter 8 tested 5 equality 2
+boundary 3 3 diameter 12 tested 60 equality 4
+boundary 4 1 diameter 8 tested 12 equality 2
+boundary 4 2 diameter 16 tested 450 equality 10
+boundary 4 3 diameter 24 tested 2720 equality 10
+boundary 5 1 diameter 16 tested 600 equality 10
+boundary 5 2 diameter 32 tested 34500 equality 30
+boundary 6 1 diameter 32 tested 75900 equality 44
+All finite checks passed.
