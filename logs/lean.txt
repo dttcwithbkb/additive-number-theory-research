@@ -1,0 +1,7 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+'SegmentVolume.graph_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SegmentVolume.constant_of_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SegmentVolume.compressed_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SegmentVolume.volumeLE_of_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SegmentVolume.width_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SegmentVolume.conjectureTwo_of_widthBound' depends on axioms: [propext, Classical.choice, Quot.sound]

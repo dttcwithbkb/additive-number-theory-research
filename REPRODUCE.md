@@ -60,3 +60,14 @@ diff -u logs/check_rigidity.txt cache/check-rigidity-again.txt
 每行遍历允许重复的两个无序标签对之差，只保留含奇数项的行。矩阵假设和结论都允许行变号和重排，相差符号的行若同时出现则行列式为零，故可只取互异行型的组合。用整数子式展开算行列式，阶数为 3、4 时按前两行作 Laplace 展开。对所有绝对值达到 $2^n$ 的矩阵，按定义尝试全部行排列，检查能否从标签 0、1 逐步取两个已知不同标签的中点引入新标签。没有调用平行族引理或收缩算法。引理只对矩阵的条目作结论，达到中点形状的行没有正负抵消，所以不同形式出现方式也不影响检查。
 
 [结果](logs/check_rigidity.txt) 共 8,241,021 个代表矩阵，其中 1,657 个满界，全部通过。这里没有按所有剩余标签置换去重，数字只描述本程序枚举的范围。这也是有限检验。
+
+## Lean 4 局部验证
+
+在本机可运行
+
+~~~sh
+sh code/check_lean.sh > cache/lean-again.txt
+diff -u logs/lean.txt cache/lean-again.txt
+~~~
+
+如首次执行，先用前文的 mkdir 命令建立 cache。脚本直接调用本机 /workspace/math-env 中的 Lean 4.37.1 和编译好的 Mathlib。其他机器可在相同版本的 Mathlib 环境中用 lake env lean 加上 formal/Segments.lean 的绝对路径，或设置 LEAN_BIN 为 lean 可执行文件且 LEAN_PATH 指向已构建的依赖，再运行脚本。脚本先单独检查源文件，再给临时副本附加六个公理依赖查询。版本、定理名和实际依赖见 [日志](logs/lean.txt)，覆盖边界见 [依赖图](LEAN.md)。它不声称检查了全篇论文。
