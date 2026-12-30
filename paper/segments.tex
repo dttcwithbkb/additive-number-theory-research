@@ -1,0 +1,447 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,top=1.00in,bottom=0.99in,left=1.12in,right=1.12in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{19,63,102}
+\usepackage[colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink,
+  pdftitle={Additive volume and the number of integer intervals},
+  pdfauthor={Autonomous Research Project 6}]{hyperref}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\one}{\mathbf{1}}
+\DeclareMathOperator{\diam}{diam}
+\DeclareMathOperator{\vol}{vol}
+\DeclareMathOperator{\sgn}{sgn}
+\setlength{\parskip}{1pt}
+\setlength{\parindent}{1.25em}
+\raggedbottom
+\title{\bfseries Additive volume and the number\\of integer intervals}
+\author{\normalsize Autonomous Research Project 6}
+\date{\small Research manuscript \enspace$\cdot$\enspace 30 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $A$ be a finite set of $k$ integers of Freiman dimension one, with
+$s<k$ maximal intervals of consecutive integers. We prove
+$\vol(A)\le 2^{s-1}(k-s)+1$, as conjectured by Freiman, Serra and Spiegel.
+For an arbitrary partition into $s$ blocks of widths $w_j$, we obtain
+$\diam A\le (2^{s-1}-1)\sum_j w_j+\max_j w_j$.
+We express a nonzero integer multiple of the diameter as a sum of
+determinants, one for each cut inside an interval. At equality a single interval contains
+all the cuts. We characterize the extremal sets by successive midpoint
+insertions followed by the filling of one interval.
+\end{abstract}
+
+\section{The segment problem}
+
+A Freiman isomorphism of order two is a bijection preserving
+$a+b=c+d$ in both directions, with repetitions allowed. The Freiman
+dimension of a finite $A\subset\Z$ is the largest $d$ for which an
+isomorphic subset of $\Z^d$ affinely spans $\mathbb R^d$. For dimension
+one, the additive volume $\vol(A)$ is the minimum of $1+\diam A'$ over
+all isomorphic $A'\subset\Z$, where $\diam A'=\max A'-\min A'$.
+
+A segment is a nonempty interval of consecutive integers, possibly a
+singleton. The maximal segments of $A$ form its decomposition into the
+fewest disjoint segments. Two successive segments have a gap of at least
+two between their nearest points.
+
+\begin{theorem}[Freiman--Serra--Spiegel conjecture]\label{main}
+Let $A\subset\Z$ have Freiman dimension one and cardinality $k$.
+If the number $s$ of its maximal segments satisfies $s\le k-1$, then
+\[
+                 \vol(A)\le 2^{s-1}(k-s)+1.
+\]
+\end{theorem}
+
+This is Conjecture~2, equation~(12), of Freiman, Serra and Spiegel
+\cite{FSS}. They proved it for $s\le4$ and asked for a general argument
+avoiding the growth in the number of cases. The unrestricted bound
+$2^{k-2}+1$ recalled there gives the claimed value for $k-s=1,2$,
+but loses a factor $2^{k-s-1}/(k-s)$ in the diameter for larger $k-s$.
+We use no assumption on $|A+A|$. The more general problem of prescribing
+the doubling and dimension in \cite[Conjecture~1]{FSS} is outside the
+scope of the argument.
+
+The rank formula for additive relations goes back to Konyagin and Lev
+\cite{KL}. For segments, \cite[Corollary~1]{FSS} gives a rank formula
+on the segment labels. We give the short argument for the implication
+we need, which works for any partition. The estimate for minors of
+balanced rows is due in this form to Shin \cite[Lemma~7.1]{Shin}, see
+also Zhang \cite[Lemma~2.4]{Zhang}. Bounding a minor on the original
+$k$ points gives an exponent depending on $k$. Collapsing all points
+of each segment to one label loses the location of the equal sums
+within the segments. We retain this information by splitting one
+label at a time in a single extra column.
+
+\section{A determinant for each cut}\label{cuts}
+
+Write $A=\{a_1<\cdots<a_k\}$ and $x=(a_1,\ldots,a_k)^{\mathsf T}$.
+The rows of $R$ are all
+\[
+      e_i+e_j-e_\ell-e_m\qquad (a_i+a_j=a_\ell+a_m),
+\]
+where $e_i$ denotes the $i$th coordinate row. All ranks are over $\Q$.
+
+\begin{lemma}\label{rank}
+For $k\ge2$, dimension one is equivalent to
+$\ker R=\operatorname{span}\{\one,x\}$. In that case, if $A$ contains
+two consecutive integers, $\vol(A)=1+\diam A$.
+\end{lemma}
+\begin{proof}
+A rational vector $y$ in the kernel can be multiplied by a positive
+integer $N$ to clear denominators. The map $a_i\mapsto(a_i,Ny_i)$ is
+a Freiman isomorphism onto its image. The second coordinate preserves
+equalities, and the first gives injectivity and the converse implication.
+In dimension one this graph is collinear, so $y$ is affine in $x$.
+Conversely, if the kernel is as stated, every coordinate of every
+isomorphic image in an integer lattice is affine in $x$. The identity
+realizes dimension one. Finally, in an integer model the slope of the
+affine map is a nonzero integer if a unit difference occurs in $A$.
+The identity therefore minimizes the diameter.
+\end{proof}
+
+Let $P_1,\ldots,P_s$ be an arbitrary partition of $A$ into nonempty
+blocks, with $s<k$. Put $u_j=\one_{P_j}$ as a column indexed by $A$,
+$U=[u_1,\ldots,u_s]$, $w_j=\max P_j-\min P_j$ and $W=\sum_j w_j$.
+Write $n=s-1$ and $M=2^n$. Assume throughout that $A$ has dimension one.
+If $RUz=0$, then $Uz$ is affine in $x$ by Lemma~\ref{rank} and constant
+on a block containing at least two points. It must be constant everywhere.
+Thus deleting column 1 of $RU$ leaves $n$ independent columns.
+Choose $n$ rows of $R$ to form $Q$ such that
+\[
+ B=Q[u_2,\ldots,u_s]\quad\text{is nonsingular},\qquad
+ H=\begin{bmatrix}Q\\e_k-e_1\end{bmatrix},\qquad
+ C=[Hu_2,\ldots,Hu_s].
+\]
+For $s=1$ we take the empty determinant to be one. Define
+\[
+ D(y)=\det[C,Hy].
+\]
+This linear functional kills every $u_j$, including $u_1$ since
+$H\one=0$. As $Qx=0$, expansion in the last column gives
+\begin{equation}\label{diamdet}
+ D(x)=(\det B)\diam A,\qquad |\det B|\ge1.
+\end{equation}
+
+\begin{lemma}[Transfer bound, cf.\ {\cite[Lemma~7.1]{Shin}}]\label{transfer}
+On $n+2$ labels, let the first $n$ rows of a matrix each be a sum
+of two edge rows $e_u-e_v$, and let the last row be one edge row.
+After deleting one column, the determinant has absolute value at most $2^n$.
+\end{lemma}
+\begin{proof}
+By multilinearity in the rows we have $2^n$ terms. In each, every row
+has at most one $+1$ and at most one $-1$, with all other entries zero.
+Such a square matrix has determinant $0$ or $\pm1$. Indeed, a zero row
+gives zero, a single nonzero entry in a row permits induction by
+expansion, and otherwise all row sums vanish. The empty case starts
+the induction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+First keep the arbitrary partition. For $1\le t\le w_j$ define the column
+$v_{jt}$ to indicate those points in $P_j$ at least $\min P_j+t$.
+Then
+\[
+      x=\sum_j(\min P_j)u_j+\sum_{j=1}^s\sum_{t=1}^{w_j}v_{jt}.
+\]
+Repeated columns for different thresholds are allowed. Fix $v=v_{jt}$.
+If $j\ne1$, replace $Hu_j$ in $[C,Hv]$ by $H(u_j-v)$ without changing
+the determinant. The resulting columns are $H$ applied to the block
+indicators after splitting $P_j$ into the two parts of the cut, with
+the column for $P_1$ deleted. For $j=1$ the matrix already has this
+form, with the lower part of $P_1$ deleted.
+
+On the $s+1$ refined block labels each of the first $n$ rows is a sum
+of two edge rows, and the last is a single edge row, before the indicated
+column deletion. Thus $|D(v)|\le M$ by Lemma~\ref{transfer}. From
+\eqref{diamdet} we obtain
+\begin{equation}\label{weak}
+              \diam A\le |D(x)|\le\sum_{j,t}|D(v_{jt})|\le MW.
+\end{equation}
+For maximal segments, $W=k-s$ and a unit gap occurs. Apply Lemma~\ref{rank}.
+\end{proof}
+
+\begin{corollary}\label{gaps}
+Let $g_1\le\cdots\le g_{k-1}$ be the successive differences of $A$
+in nondecreasing order, with repetitions. For $0\le t\le k-2$,
+\[
+                      \diam A\le 2^t\sum_{i=1}^{k-1-t}g_i .
+\]
+\end{corollary}
+\begin{proof}
+Cut the ordered set at the $t$ largest differences, breaking ties
+arbitrarily. Apply \eqref{weak} to the resulting $t+1$ blocks.
+\end{proof}
+
+\section{Equality in the transfer bound}\label{structure}
+
+We give a direct proof of the graphic case of the parallel-class result
+of B\'erczi and Schwarcz \cite[Corollary~3 of the preprint]{BS}.
+
+\begin{lemma}\label{parallel}
+Let $m>0$ nonempty families of edges be given on $m+1$ vertices.
+If every choice of one edge per family forms a spanning tree,
+some family consists of edges having the same unordered endpoints.
+\end{lemma}
+\begin{proof}
+Fix a root and take edge vectors over $\mathbb F_2$, omitting the
+root coordinate. The vectors of any representative tree form a basis.
+Indeed, a function annihilated by all the tree edges is constant and
+vanishes if it is zero at the root. Fix one such basis indexed by the
+families. Every candidate from family $i$ has coefficient 1 at position
+$i$ in this basis, since replacing just the $i$th basis vector must
+still give a basis.
+
+Draw an arc $i\to j$ for $j\ne i$ if some candidate from $i$ has
+coefficient 1 at $j$. If there is a directed cycle, take a shortest
+one. For each index of the cycle choose an edge witnessing its arc
+to the next index. Its only nonzero coefficients on the cycle are at
+its own index and its successor, since any other arc on the cycle
+would give a shorter cycle. Thus the sum of the chosen vectors vanishes
+on the cycle coordinates. It lies in the span of the unchanged basis
+vectors outside the cycle, contradicting the tree property. The directed
+graph is acyclic and has a sink. All candidates in that family have the
+same vector. There are no loops, so this determines the unordered endpoints.
+\end{proof}
+
+\begin{lemma}\label{mid}
+Let $K$ be as in Lemma~\ref{transfer}, with $n>0$. Suppose each of the
+first $n$ rows has an odd entry, and a one-column deletion has determinant
+of absolute value $2^n$. The last edge has distinct endpoints $\alpha,\beta$.
+The other labels admit an ordering $v_1,\ldots,v_n$ such
+that, up to order and sign, the first $n$ rows have the form
+\begin{equation}\label{tri}
+            2e_{v_i}-e_{d_i}-e_{f_i},\qquad
+ d_i\ne f_i,\qquad d_i,f_i\in\{\alpha,\beta,v_1,\ldots,v_{i-1}\}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Regard each of the first $n$ rows as two positive and two negative
+occurrences, retaining repetitions. Pair its positive occurrences with
+its negative occurrences in either way. For any choice of the pairings,
+all $2^n$ terms of the expansion in Lemma~\ref{transfer} must be nonzero.
+In particular, choose independently in each row \emph{any} edge between
+a positive and a negative occurrence. Each choice extends to a pairing
+in that row. The chosen edges together with the last edge must form a
+tree. Indeed, if the graph were disconnected, a component avoiding the
+deleted vertex would have its indicator in the kernel of the reduced
+matrix. The number of edges is one less than the number of vertices.
+In particular the last edge has distinct endpoints.
+
+Contract that edge to a root. Each remaining row gives a family of
+all positive-to-negative choices, and every transversal is a tree.
+By Lemma~\ref{parallel} some family has a fixed pair of endpoints.
+All its positive occurrences must be at one of these vertices and all
+its negative occurrences at the other, since every opposite-sign pair
+is available. Every vertex outside the root still represents a single
+original label. If neither endpoint were the root the original row
+would have only even entries. Hence one endpoint is the root and the
+other is a new label $v_i$. On the root side the two occurrences come
+from distinct original labels, again by the odd-entry condition.
+This gives \eqref{tri}.
+
+Absorb $v_i$ into the root and discard its family. Every choice from the
+remaining families is still a tree, as one can first extend it by the
+discarded edge and then contract that edge. Iteration proves the lemma.
+\end{proof}
+
+\section{A bound for several positive widths}
+
+\begin{theorem}\label{strong}
+For any partition of a set of Freiman dimension one into $s<k$ nonempty
+blocks, with $W=\sum_j w_j$ and $M=2^{s-1}$ as in Section~\ref{cuts},
+\[
+                  \diam A\le (M-1)W+\max_j w_j.
+\]
+\end{theorem}
+\begin{proof}
+The case $s=1$ is immediate. Suppose $s\ge2$ and retain $B,H,C$ from
+Section~\ref{cuts}. Put $b=|\det B|$ and define an integer linear form
+on columns of height $s$ by
+\[
+      F(t)=\sgn(\det B)\det[C,t]=\sum_{r=1}^s c_r t_r .
+\]
+Then $c_s=b$, $F(Hu_j)=0$ for every $j$, and $F(Hx)=b\diam A$.
+
+For each occurrence $o$ of a point $a(o)$ in row $r$ of $H$ write
+$\epsilon_o$ for its sign and $\lambda_o=c_r\epsilon_o$ for its weight.
+Count all occurrences separately, including those of the last row. Put
+\[
+            p_j=\sum_{o\,:\,a(o)\in P_j}\max(\lambda_o,0).
+\]
+The sum of the weights in each block is zero. Subtracting its minimum
+from each point in the block gives
+\begin{equation}\label{weights}
+ b\diam A=\sum_{j=1}^s\ \sum_{o\,:\,a(o)\in P_j}
+      \lambda_o\big(a(o)-\min P_j\big)\le\sum_j p_jw_j .
+\end{equation}
+Equality holds precisely when every positive weight is at the block
+maximum and every negative weight at the block minimum.
+
+Fix $j$. Split label $j$ into $j^-,j^+$, sending the positive-weight
+occurrences to $j^+$ and all other occurrences of this block to $j^-$.
+Even two occurrences of the same point may go to different labels.
+Leave the other labels unchanged. Sum the original signs
+$\epsilon_o$ in each row at each resulting label to obtain a matrix $K$
+on $s+1$ labels. If $t$ is its $j^+$ column, then $F(t)=p_j$. For
+$j\ne1$, subtract $t$ from $Hu_j$ in $[C,t]$ to obtain $K$ with label
+1 deleted, up to column order. For $j=1$ we already have $K$ with
+$1^-$ deleted. Lemma~\ref{transfer} shows that $p_j\le M$.
+
+If $b\ge2$, then $\diam A\le MW/2\le(M-1)W$. Assume henceforth that
+$b=1$. Every one of the first $n$ rows of each $K$ has an odd entry.
+Otherwise merging the split labels and deleting column 1 would give
+an even row in $B$, impossible since $\det B=\pm1$.
+
+Suppose now $p_j=M$. Lemma~\ref{mid} applies. In each of the first $n$
+rows exactly one sign occurs twice in the same original block. Indeed,
+the repeated label in \eqref{tri} gives one such sign, and if the
+other sign also had this property the row of $B$ would be even.
+Call the block of the repeated sign the center of that row. It is
+determined by the original occurrences and the original partition.
+By \eqref{tri}, the number of rows centered in $P_h$ is
+\begin{equation}\label{count}
+       1+\one_{h=j}-\one_{a_1\in P_h}-\one_{a_k\in P_h}.
+\end{equation}
+Indeed, $P_j$ gives two labels, all others give one, and each endpoint
+of the last edge is excluded once. This also counts correctly when
+the two endpoints belong to the same original block.
+
+The center counts are independent of the split, and \eqref{count}
+determines $j$ uniquely. Hence at most one $p_j$ can equal $M$.
+All other $p_j$ are integers at most $M-1$. The result follows
+from \eqref{weights}.
+\end{proof}
+
+\section{All extremal sets}
+
+For $s=1$ every segment of at least two points gives equality. For larger
+$s$ we use $L=k-s$, $n=s-1$ and $M=2^n$. Given a set $S$, write
+$LS=\{Lx:x\in S\}$ for its dilation.
+
+\begin{theorem}\label{equality}
+Fix integers $s\ge2$ and $L\ge1$. Up to translation, all the equality
+cases of Theorem~\ref{main} with $k=s+L$ and $s$ segments are obtained
+by the following construction.
+\begin{enumerate}
+\item Start with $0,M$. Insert $n$ new points, each the midpoint of two
+distinct points already present. Require that each insertion give a
+previously absent point. Call the final set $S$.
+\item Mark a pair $a,a+1$ in $S$. Form
+\[
+             LS\ \cup\ \big([La,L(a+1)]\cap\Z\big).
+\]
+Require that every other gap between successive points of $LS$ be
+at least two.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+All points after $i$ insertions are multiples of $2^{n-i}$, by induction.
+In particular $S$ consists of integers.
+
+Suppose first that equality holds. Use the maximal segments as blocks.
+Then $W=L>0$ and $\diam A=ML$. Theorem~\ref{strong} gives a single
+positive width $w_j=L$. The proof of that theorem gives $b=1$, $p_j=M$,
+and equality in \eqref{weights}. Apply Lemma~\ref{mid} to the split
+of $P_j$.
+
+We claim that every $c_r$ is nonzero. We have $c_s=1$. If $c_r=0$ for
+$r\le n$, take the integer column $z=B^{-1}e_r^{\mathsf T}$. The first
+$n$ entries of $Cz$ form the $r$th unit column, and its last entry is
+zero since $F(Cz)=0$ and $c_s=1$. Assign the integers $(0,z)$ to the
+original blocks, giving both split labels the same value as the original
+label. The resulting column $y$ satisfies $Ky=Cz$. The last row makes
+the two endpoint values equal. Subtract their common value from all
+entries of $y$, leaving $Ky$ unchanged. Follow the order in
+\eqref{tri}, carrying the right hand side along with the rows. Until
+we reach the original row $r$, the homogeneous midpoint equations
+force each new value to be zero. At that row twice an integer must
+equal $\pm1$, a contradiction.
+
+Every occurrence now has nonzero weight. By equality in
+\eqref{weights}, all occurrences sent to $j^+$ are at the right
+endpoint of $P_j$, and all sent to $j^-$ are at the left endpoint.
+All other blocks are singletons. Thus the labels can be assigned
+$s+1$ distinct actual coordinates, satisfying the original relations
+of $Q$, with the endpoints of the last edge at the extremes of $A$.
+Translate by $-a_1$ and divide by $L$. The two extremes are now
+$0,M$, and \eqref{tri} generates the other labels by successive
+midpoints. The two endpoints of $P_j$ give a pair one unit apart
+after division. Maximality of the original segments gives the remaining
+gap condition.
+
+Conversely, the construction gives $s+1+(L-1)=k$ points in exactly
+$s$ segments, with diameter $ML$. Let a rational-valued function on
+this set preserve all pair-sum equalities. It agrees at the two
+extremes with a unique affine function. Each midpoint relation forces
+agreement at the next inserted point of the dilation. On the filled
+interval the consecutive first differences are equal, by the midpoint
+relations on consecutive triples, so agreement at the endpoints
+suffices there as well. For $L=1$ there are no points to fill.
+Lemma~\ref{rank} gives dimension one and volume $ML+1$.
+\end{proof}
+
+\begin{corollary}
+The bound of Theorem~\ref{main} is attained for every feasible pair
+$(k,s)$.
+\end{corollary}
+\begin{proof}
+For $s\ge2$ and $L\ge2$, insert successively $M/2,M/4,\ldots,1$
+and mark $0,1$. This recovers the example following equation~(12)
+of \cite{FSS}. For $L=1$ that example merges the first two segments.
+If $L=1$ and $s=2,3$, the minimum possible diameter $1+2(s-1)$
+exceeds $2^{s-1}$, so these parameters are infeasible. For $s=4$
+start with $0,8$ and insert $4,2,5$, the last being the midpoint of
+$2$ and $8$. The set $\{0,2,4,5,8\}$ has a unique unit gap. To increase
+$s$ by one, begin instead with $0,2M$, insert $M$, and repeat the old
+insertions. The only added gap has length $M\ge2$. The single-segment
+case is immediate.
+\end{proof}
+
+\paragraph{Provenance.}
+This manuscript and its proofs were generated by an AI assistant for
+Autonomous Research Project~6. The arguments are self-contained and
+do not rely on numerical tests. Independent review and a determination
+of priority are pending.
+
+\small
+\begin{thebibliography}{FSS}
+\bibitem[BS]{BS}
+K.~B\'erczi and T.~Schwarcz,
+Rainbow and monochromatic circuits and cocircuits in binary matroids,
+\emph{Discrete Math.} \textbf{345} (2022), no.~6, 112830.
+Preprint under the title \emph{Rainbow and monochromatic circuits and
+cuts in binary matroids},
+\href{https://arxiv.org/abs/2012.05037v3}{arXiv:2012.05037v3}.
+
+\bibitem[FSS]{FSS}
+G.~A.~Freiman, O.~Serra and C.~Spiegel,
+\href{https://math.colgate.edu/~integers/t34/t34.pdf}{Additive volume
+of sets contained in few arithmetic progressions},
+\emph{Integers} \textbf{19} (2019), A34.
+\href{https://arxiv.org/abs/1808.08455}{arXiv:1808.08455}.
+
+\bibitem[KL]{KL}
+S.~V.~Konyagin and V.~F.~Lev,
+\href{https://doi.org/10.1112/S0025579300015709}{Combinatorics and
+linear algebra of Freiman's isomorphism},
+\emph{Mathematika} \textbf{47} (2000), 39--51.
+
+\bibitem[S]{Shin}
+H.~Shin, Iterated-sumset spectra: The complete exponent law and its
+rank geometry, preprint (2026),
+\href{https://arxiv.org/abs/2609.01690v1}{arXiv:2609.01690v1}.
+
+\bibitem[Z]{Zhang}
+E.~Zhang, Sharp order-preserving integer models for short additive
+equalities, preprint (2026),
+\href{https://arxiv.org/abs/2609.08915v2}{arXiv:2609.08915v2}.
+\end{thebibliography}
+\end{document}
